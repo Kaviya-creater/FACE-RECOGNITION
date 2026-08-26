@@ -1,0 +1,10 @@
+{
+  "name": "Face Recognition Project Hub",
+  "description": "Academic project suite for Kaviya N (B.Tech AIML) featuring complete Python face recognition source files, setup guidelines, standard academic project report, and slides outline.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
